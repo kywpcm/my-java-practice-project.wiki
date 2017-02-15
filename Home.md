@@ -9,8 +9,8 @@
   * polymorphism, template method design pattern
   * 주석 처리 완료
 
-[SimpleCollectionSample]
-#summary 02. 자바 Collection(List, Set)과 Map 계열 자료구조 사용의 프로토타입 프로젝트. 주석 처리 완료
+#summary 02.SimpleCollectionSample
+자바 Collection(List, Set)과 Map 계열 자료구조 사용의 프로토타입 프로젝트. 주석 처리 완료
 
 = Introduction =
 
